@@ -6,6 +6,8 @@ Since Obsidian 1.15, a click on a link to a file that Obsidian cannot show itsel
 
 It works for every way of opening such a file: a link or an embed (`![[A_437.cdxml]]`) in Reading view or Live Preview, the file explorer, the quick switcher, buttons and commands that open a vault file.
 
+![Without the plugin, a click on a link to IM_1.cdxml shows Obsidian's question "This file will open outside of Obsidian…" and the file opens only after a second click on Open this file. With the plugin, one click opens the file in its program, as Open in default app does. Settings: file types (default cdx, cdxml, mnova, pdf) and the folder they must be in (default Files, with its subfolders); programs, scripts, web pages, SVG, Office files with macros and disk images are never opened directly](docs/before-after.png)
+
 ## Settings
 - **File types**, separated by commas (default `cdx, cdxml, mnova, pdf`). Dots, `*.` and capital letters are ignored (`.CDXML` = `cdxml`).
 - **Folder** (default `Files`): only files in this folder and its subfolders open with one click. Empty = the whole vault. Paths with `.` or `..` parts never count as inside.
