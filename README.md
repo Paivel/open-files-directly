@@ -1,6 +1,6 @@
 # Open Files Directly
 
-*Written for [Chemistry Lab Notebook for Obsidian](https://github.com/Paivel/chemistry-lab-notebook-for-obsidian), a vault for organic-chemistry lab notebooks.*
+*Written for [Chemistry Lab Notebook for Obsidian](https://github.com/Paivel/chemistry-lab-notebook-for-obsidian), a vault for organic-chemistry lab notebooks. To start a notebook, download the whole vault: besides this plugin it brings the templates, the other plugins and their settings. The plugin then updates from the Community Plugins directory. Install it on its own only if you do not need the rest of the notebook.*
 
 Since Obsidian 1.15, a click on a link to a file that Obsidian cannot show itself (a `.cdxml` or `.cdx` reaction, a `.mnova` spectrum) first asks *"Open file in another app? This file will open outside of Obsidian…"*, and the file opens only after a second click on **Open this file**. With this plugin, links to the file types you list open in their program with one click, as Obsidian's own **Open in default app** menu item does, but only for files in one folder (**Files** and its subfolders, by default). For the same types anywhere else in the vault Obsidian keeps asking.
 
